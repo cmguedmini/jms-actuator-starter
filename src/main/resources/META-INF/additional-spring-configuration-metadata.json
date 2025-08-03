@@ -1,0 +1,28 @@
+{
+  "properties": [
+    {
+      "name": "management.jms.enabled",
+      "type": "java.lang.Boolean",
+      "description": "Enable JMS management endpoints.",
+      "defaultValue": true
+    },
+    {
+      "name": "management.jms.auto-discover",
+      "type": "java.lang.Boolean",
+      "description": "Auto-discover JMS listeners in the application context.",
+      "defaultValue": true
+    },
+    {
+      "name": "management.jms.include-details",
+      "type": "java.lang.Boolean",
+      "description": "Include listener details in health check.",
+      "defaultValue": true
+    },
+    {
+      "name": "management.jms.operation-timeout",
+      "type": "java.lang.Long",
+      "description": "Timeout for listener operations in milliseconds.",
+      "defaultValue": 5000
+    }
+  ]
+}
